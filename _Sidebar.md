@@ -3,5 +3,5 @@
 ## Features
 + [Items](https://github.com/AlonsoAliaga/BetterTeleport/wiki/Items)
 ## Developer API
-+ [BetterRepairAPI](https://github.com/AlonsoAliaga/BetterTeleport/wiki/BetterTeleportAPI)
++ [BetterTeleportAPI](https://github.com/AlonsoAliaga/BetterTeleport/wiki/BetterTeleportAPI)
 + [Custom events](https://github.com/AlonsoAliaga/BetterTeleport/wiki/Custom-events)
