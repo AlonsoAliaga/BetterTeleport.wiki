@@ -5,7 +5,7 @@ Event fired when a scroll is written with a location. Can be called when using a
 ## Methods
 ### `Player getPlayer();`
 + Return player that saved the location.
-### `Player isInstant();`
+### `boolean isInstant();`
 + Return if scroll is instant teleport scroll or not.
 ### `boolean isCancelled();`
 + Check if event is cancelled.
