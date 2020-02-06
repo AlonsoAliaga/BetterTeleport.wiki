@@ -3,7 +3,7 @@ The plugin adds new events that can be used by any developer in a custom plugin 
 ## Description
 Event fired when a scroll is written with a location. Can be called when using a normal or instant scroll. This is NOT fired when using the api to create a scroll with a location selected.
 ## Methods
-### `Player getPlayer();`
+### `@Nonnull` `Player getPlayer();`
 + Return player that saved the location.
 ### `boolean isInstant();`
 + Return if scroll is instant teleport scroll or not.
@@ -11,6 +11,10 @@ Event fired when a scroll is written with a location. Can be called when using a
 + Check if event is cancelled.
 ### `void setCancelled(boolean cancelled);`
 + Cancel the event.
+### `@Nullable` `String getCancelMessage();`
++ Get the message sent if event is cancelled. If null, no message will be sent.
+### `void setCancelMessage(@Nullable String cancelMessage);`
++ Set the message that will be sent if event is cancelled. If null, no message will be sent.
 
 # MysteryDustExamineEvent
 ### Description
