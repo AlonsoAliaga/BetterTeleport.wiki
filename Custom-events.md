@@ -16,37 +16,44 @@ Event fired when a scroll is written with a location. Can be called when using a
 ### `void setCancelMessage(@Nullable String cancelMessage);`
 + Set the message that will be sent if event is cancelled. If null, no message will be sent.
 
-# MysteryDustExamineEvent
+# PlayerScrollUseEvent
 ### Description
-Event fired when a mytery dust is examined.
+Event fired when a scroll is used by a player.
 ### Methods
 ### `boolean isCancelled();`
 + Check if event is cancelled.
 ### `void setCancelled(boolean cancelled);`
 + Cancel the event.
-### `String getCustomMessage();`
-+ Get custom message for the event.
-### `void setCustomMessage(String customMessage);`
-+ Set custom message for the event. If not null, this message will be sent instead of the default in configuration.
-### `ItemStack getFoundItem()`
-+ Get the actual found item. It's a clone, can't be modified.
-### `void setFoundItem(ItemStack foundItem)`
-+ Set the actual found item. If null, message will be sent but no item will be added.
-# OldScrollDustOffEvent
+### `@Nullable` `String getCancelMessage();`
++ Get the message sent if event is cancelled. If null, no message will be sent.
+### `void setCancelMessage(@Nullable String customMessage);`
++ Set the message that will be sent if event is cancelled. If null, no message will be sent.
+### `int getRemainingUses()`
++ Get the actual amount of remaining uses of this scroll. If 0 or lower scroll is about to break.
+### `void setRemainingUses(int remainingUses)`
++ Set the actual amount of remaining  uses of this scroll. If 0 or lower scroll will break.
+### `@Nonnull` `Location getFrom()`
++ Get the location from where the player start casting the scroll.
+### `@Nonnull` `Location getTo()`
++ Get the location where the player will be teleported to when the scroll casting is completed.
+### `void setTo(@Nonnull Location to)`
++ Set the location where the player will be teleported to when the scroll casting is completed.
+
+# PlayerScrollTeleportEvent
 ### Description
-Event fired when an old scroll is dusted off.
+Event fired when a player is teleported using a scroll.
 ### Methods
 ### `boolean isCancelled();`
 + Check if event is cancelled.
 ### `void setCancelled(boolean cancelled);`
 + Cancel the event.
-### `String getCustomMessage();`
-+ Get custom message for the event.
-### `void setCustomMessage(String customMessage);`
-+ Set custom message for the event. If not null, this message will be sent instead of the default in configuration.
-### `OldScrollType getOldScrollType();`
-+ Get the old scroll type being dusted off. Can be `OldScrollType.COMMON`, `OldScrollType.RARE,` `OldScrollType.EPIC` or `OldScrollType.LEGENDARY`.
-### `ItemStack getFoundItem();`
-+ Get the found item. This is clone, can't be modified.
-### `void setFoundItem(ItemStack foundItem);`
-+ Set the actual found item. If null, message will be sent but no item will be added.
+### `@Nullable` `String getCancelMessage();`
++ Get the message sent if event is cancelled. If null, no message will be sent.
+### `void setCancelMessage(@Nullable String customMessage);`
++ Set the message that will be sent if event is cancelled. If null, no message will be sent.
+### `@Nonnull` `Location getFrom()`
++ Get the location from where the player start casting the scroll.
+### `@Nonnull` `Location getTo()`
++ Get the location where the player will be teleported to when the scroll casting is completed.
+### `void setTo(@Nonnull Location to)`
++ Set the location where the player will be teleported to when the scroll casting is completed.
