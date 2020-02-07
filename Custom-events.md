@@ -1,5 +1,5 @@
 The plugin adds new events that can be used by any developer in a custom plugin to modify results, items, etc..
-# ScrollLocationSaveEvent
+# PlayerScrollLocationSaveEvent
 ## Description
 Event fired when a scroll is written with a location. Can be called when using a normal or instant scroll. This is NOT fired when using the api to create a scroll with a location selected.
 ## Methods
@@ -15,6 +15,10 @@ Event fired when a scroll is written with a location. Can be called when using a
 + Get the message sent if event is cancelled. If null, no message will be sent.
 ### `void setCancelMessage(@Nullable String cancelMessage);`
 + Set the message that will be sent if event is cancelled. If null, no message will be sent.
+### `@Nonnull` `Location getSavedLocation();`
++ Get the location being written in the scroll.
+### `setSavedLocation(@Nonnull Location savedLocation);`
++ Set the location being written in the scroll.
 
 # PlayerScrollUseEvent
 ### Description
