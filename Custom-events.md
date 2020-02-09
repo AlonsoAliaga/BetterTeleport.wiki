@@ -71,7 +71,7 @@ Event fired when a player is casting a Teleport Scroll but it's interrupted.
 + Check if event is cancelled.
 ### `void setCancelled(boolean cancelled);`
 + Cancel the event.
-### `@Nonnull` `CancelReason getCancelReason();`
+### `@Nonnull` `EndReason getEndReason ();`
 + Get the reason that cause the event to be fired. Can be MOVEMENT, DISCONNECT or DAMAGE.
 ### `@Nonnull` `Location getFrom()`
 + Get the location from where the player start casting the scroll.
