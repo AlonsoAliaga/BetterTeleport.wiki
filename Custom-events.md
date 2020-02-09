@@ -61,3 +61,21 @@ Event fired when a player is teleported using a scroll.
 + Get the location where the player will be teleported to when the scroll casting is completed.
 ### `void setTo(@Nonnull Location to)`
 + Set the location where the player will be teleported to when the scroll casting is completed.
+
+
+# PlayerScrollCastEndEvent
+### Description
+Event fired when a player is casting a Teleport Scroll but it's interrupted.
+### Methods
+### `boolean isCancelled();`
++ Check if event is cancelled.
+### `void setCancelled(boolean cancelled);`
++ Cancel the event.
+### `@Nonnull` `CancelReason getCancelReason();`
++ Get the reason that cause the event to be fired. Can be MOVEMENT, DISCONNECT or DAMAGE.
+### `@Nonnull` `Location getFrom()`
++ Get the location from where the player start casting the scroll.
+### `@Nonnull` `Location getTo()`
++ Get the location where the player will be teleported to when the scroll casting is completed.
+### `void setTo(@Nonnull Location to)`
++ Set the location where the player will be teleported to when the scroll casting is completed.
