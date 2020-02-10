@@ -3,7 +3,7 @@
 ### Description:
 Scroll used to teleport to a location after X amount of seconds of casting.
 ### How to obtain one?
-Teleport scrolls can be crafted. This can be different depending on how the owner setup the plugin.
+Teleport scrolls can be crafted. This can be different depending on how the owner setup the plugin.\
 <img align="center" width="70%" height="70%" src="https://i.gyazo.com/fbd9c08c68a341ac781469e924f5f7de.png"></img>
 ### How to use?
 To save location you need to shift-right click the scroll.
@@ -16,7 +16,7 @@ To increase the amount of remaining uses you need to place an ender pearl on the
 ### Description:
 Scroll used to teleport to a location instantly without casting.
 ### How to obtain one?
-Instant teleport scrolls can be crafted. This can be different depending on how the owner setup the plugin.
+Instant teleport scrolls can be crafted. This can be different depending on how the owner setup the plugin.\
 <img align="center" width="70%" height="70%" src="https://i.gyazo.com/fbd9c08c68a341ac781469e924f5f7de.png"></img>
 ### How to use?
 To save location you need to shift-right click the scroll.
